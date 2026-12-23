@@ -1,0 +1,12 @@
+tipo,pedido,detalhe
+valor_diferente,13,pedido R$ 3349.71 x nota R$ 3684.68
+pedido_sem_nota,17,pedido faturado sem nota correspondente
+valor_diferente,26,pedido R$ 2746.71 x nota R$ 3021.38
+pedido_sem_nota,34,pedido faturado sem nota correspondente
+valor_diferente,39,pedido R$ 2854.74 x nota R$ 3140.21
+valor_diferente,65,pedido R$ 2153.45 x nota R$ 2368.8
+valor_diferente,78,pedido R$ 2967.33 x nota R$ 3264.06
+pedido_sem_nota,85,pedido faturado sem nota correspondente
+valor_diferente,91,pedido R$ 1358.64 x nota R$ 1494.5
+nota_sem_pedido,777,nota 9999 sem pedido correspondente
+nota_duplicada,,nota 5001 aparece mais de uma vez
