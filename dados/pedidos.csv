@@ -1,0 +1,101 @@
+pedido,cliente,produto,quantidade,valor,status
+1,Papelaria Beta,Caixa de papel A4,48,1158.11,faturado
+2,Loja Gama,Fita adesiva,7,2732.66,faturado
+3,Varejo Tau,Caixa de papel A4,2,447.29,faturado
+4,Mercado Alfa,Pasta suspensa,13,2886.8,separacao
+5,Distribuidora Delta,Caneta azul cx50,38,1170.51,faturado
+6,Loja Gama,Fita adesiva,28,1413.78,faturado
+7,Distribuidora Delta,Grampeador,22,480.66,separacao
+8,Papelaria Beta,Etiqueta térmica rolo,23,2446.61,faturado
+9,Empório Zeta,Pasta suspensa,8,3894.61,separacao
+10,Papelaria Beta,Pasta suspensa,19,3331.27,faturado
+11,Distribuidora Delta,Fita adesiva,5,259.63,faturado
+12,Atacado Ômega,Caixa de papel A4,15,3476.62,separacao
+13,Atacado Ômega,Caneta azul cx50,41,3349.71,faturado
+14,Comercial Sigma,Etiqueta térmica rolo,14,2707.09,faturado
+15,Loja Gama,Pasta suspensa,47,1039.66,separacao
+16,Varejo Tau,Etiqueta térmica rolo,41,2777.59,faturado
+17,Comercial Sigma,Grampeador,50,3121.92,faturado
+18,Mercado Alfa,Grampeador,21,1652.57,faturado
+19,Distribuidora Delta,Pasta suspensa,46,1313.54,separacao
+20,Varejo Tau,Fita adesiva,30,640.06,faturado
+21,Distribuidora Delta,Fita adesiva,36,2192.79,separacao
+22,Varejo Tau,Etiqueta térmica rolo,15,3989.52,faturado
+23,Empório Zeta,Caixa de papel A4,49,264.7,faturado
+24,Loja Gama,Fita adesiva,11,3184.95,separacao
+25,Papelaria Beta,Caneta azul cx50,25,2415.88,separacao
+26,Atacado Ômega,Pasta suspensa,1,2746.71,faturado
+27,Atacado Ômega,Grampeador,42,1413.49,faturado
+28,Varejo Tau,Toner preto,30,92.72,faturado
+29,Loja Gama,Pasta suspensa,7,3492.43,faturado
+30,Distribuidora Delta,Toner preto,24,3069.04,faturado
+31,Comercial Sigma,Caneta azul cx50,2,518.52,faturado
+32,Atacado Ômega,Toner preto,4,1024.22,faturado
+33,Papelaria Beta,Fita adesiva,32,3278.81,faturado
+34,Loja Gama,Fita adesiva,31,3791.65,faturado
+35,Atacado Ômega,Pasta suspensa,39,1738.7,faturado
+36,Distribuidora Delta,Fita adesiva,20,1644.05,faturado
+37,Empório Zeta,Pasta suspensa,29,554.34,faturado
+38,Papelaria Beta,Etiqueta térmica rolo,2,2386.17,faturado
+39,Distribuidora Delta,Caixa de papel A4,5,2854.74,faturado
+40,Distribuidora Delta,Caixa de papel A4,3,3449.77,faturado
+41,Distribuidora Delta,Etiqueta térmica rolo,43,1982.82,faturado
+42,Empório Zeta,Toner preto,31,3245.39,faturado
+43,Papelaria Beta,Caixa de papel A4,43,1769.72,separacao
+44,Varejo Tau,Caneta azul cx50,47,292.35,faturado
+45,Mercado Alfa,Caneta azul cx50,47,1410.07,faturado
+46,Distribuidora Delta,Toner preto,13,2182.24,faturado
+47,Varejo Tau,Toner preto,18,1893.5,faturado
+48,Empório Zeta,Grampeador,36,463.8,faturado
+49,Papelaria Beta,Grampeador,16,731.94,separacao
+50,Empório Zeta,Toner preto,26,3617.58,faturado
+51,Varejo Tau,Caixa de papel A4,25,1119.6,separacao
+52,Atacado Ômega,Caneta azul cx50,45,3832.69,separacao
+53,Loja Gama,Toner preto,19,933.39,faturado
+54,Mercado Alfa,Fita adesiva,21,304.09,separacao
+55,Loja Gama,Caixa de papel A4,33,394.04,faturado
+56,Papelaria Beta,Pasta suspensa,5,2726.83,faturado
+57,Varejo Tau,Caixa de papel A4,37,1045.16,faturado
+58,Papelaria Beta,Caneta azul cx50,43,2368.0,faturado
+59,Atacado Ômega,Toner preto,43,2887.47,faturado
+60,Atacado Ômega,Caneta azul cx50,9,2713.03,faturado
+61,Empório Zeta,Etiqueta térmica rolo,49,3748.08,faturado
+62,Empório Zeta,Pasta suspensa,37,3984.7,faturado
+63,Distribuidora Delta,Pasta suspensa,17,599.23,faturado
+64,Papelaria Beta,Toner preto,24,1197.15,separacao
+65,Atacado Ômega,Pasta suspensa,42,2153.45,faturado
+66,Papelaria Beta,Toner preto,17,532.48,faturado
+67,Loja Gama,Etiqueta térmica rolo,19,2450.93,faturado
+68,Distribuidora Delta,Fita adesiva,41,3423.42,separacao
+69,Atacado Ômega,Grampeador,4,441.81,separacao
+70,Atacado Ômega,Caixa de papel A4,1,1387.54,faturado
+71,Atacado Ômega,Toner preto,48,1812.0,separacao
+72,Mercado Alfa,Caixa de papel A4,5,3784.6,faturado
+73,Mercado Alfa,Grampeador,24,2363.44,faturado
+74,Varejo Tau,Toner preto,3,1288.37,faturado
+75,Comercial Sigma,Toner preto,44,1058.16,faturado
+76,Comercial Sigma,Grampeador,36,3545.81,separacao
+77,Loja Gama,Toner preto,11,3906.73,faturado
+78,Varejo Tau,Caixa de papel A4,12,2967.33,faturado
+79,Varejo Tau,Grampeador,43,3467.13,faturado
+80,Atacado Ômega,Toner preto,45,503.73,faturado
+81,Empório Zeta,Toner preto,13,3281.02,separacao
+82,Comercial Sigma,Etiqueta térmica rolo,15,953.86,faturado
+83,Varejo Tau,Etiqueta térmica rolo,18,3468.26,faturado
+84,Comercial Sigma,Fita adesiva,33,1646.74,faturado
+85,Mercado Alfa,Caixa de papel A4,17,779.99,faturado
+86,Mercado Alfa,Caixa de papel A4,39,1783.49,faturado
+87,Varejo Tau,Pasta suspensa,33,533.33,faturado
+88,Atacado Ômega,Caixa de papel A4,46,1789.35,faturado
+89,Comercial Sigma,Caneta azul cx50,5,3799.59,faturado
+90,Comercial Sigma,Fita adesiva,8,2901.44,faturado
+91,Atacado Ômega,Fita adesiva,27,1358.64,faturado
+92,Loja Gama,Toner preto,27,2686.52,separacao
+93,Loja Gama,Pasta suspensa,37,1259.72,faturado
+94,Atacado Ômega,Etiqueta térmica rolo,14,1765.16,faturado
+95,Empório Zeta,Caneta azul cx50,29,2728.46,separacao
+96,Loja Gama,Fita adesiva,6,1192.44,faturado
+97,Papelaria Beta,Grampeador,49,1000.68,faturado
+98,Distribuidora Delta,Grampeador,13,657.63,faturado
+99,Distribuidora Delta,Caneta azul cx50,40,3410.97,faturado
+100,Empório Zeta,Caneta azul cx50,41,2336.63,separacao
