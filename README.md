@@ -21,8 +21,15 @@ Um script em Python que:
 ## Como rodar
 ```bash
 python gerar_dados.py   # cria os dados fictícios de exemplo
-python conferencia.py   # confere e gera o relatório
+python conferencia.py   # confere e gera o relatório em CSV
+python dashboard.py     # gera e abre o dashboard visual no navegador
 ```
+
+## Dashboard
+O `dashboard.py` transforma a conferência numa tela visual: cards com pedidos
+conferidos, divergências, % de pedidos OK e total faturado, gráfico de
+divergências por tipo, faturamento por cliente e a tabela detalhada dos erros.
+Sem instalar nada — HTML gerado só com a biblioteca padrão do Python.
 
 ## Tecnologias
 Python 3 (biblioteca padrão: `csv`, `collections`), listas, dicionários, funções e arquivos.
