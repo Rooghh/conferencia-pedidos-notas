@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Dashboard — Conferência de Pedidos x Notas</title>
+<style>
+  * { box-sizing: border-box; margin: 0; font-family: 'Segoe UI', Arial, sans-serif; }
+  body { background: #0f172a; color: #e2e8f0; padding: 32px; }
+  h1 { font-size: 26px; } .sub { color: #94a3b8; margin: 6px 0 24px; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; margin-bottom: 16px; }
+  .card { background: #1e293b; border: 1px solid #334155; border-radius: 14px; padding: 18px; }
+  .card .rotulo { color: #94a3b8; font-size: 13px; text-transform: uppercase; letter-spacing: .05em; }
+  .card .numero { font-size: 32px; font-weight: 700; margin-top: 6px; }
+  .card .detalhe { color: #94a3b8; font-size: 13px; margin-top: 4px; }
+  .vermelho { color: #f87171; } .verde { color: #4ade80; } .azul { color: #38bdf8; } .amarelo { color: #fbbf24; }
+  .grade { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 16px; margin-bottom: 16px; }
+  .painel { background: #1e293b; border: 1px solid #334155; border-radius: 14px; padding: 20px; }
+  .painel h2 { font-size: 16px; margin-bottom: 16px; }
+  .barra-linha { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; font-size: 14px; }
+  .barra-rotulo { width: 170px; color: #cbd5e1; }
+  .barra-trilho { flex: 1; background: #0f172a; border-radius: 99px; height: 14px; overflow: hidden; }
+  .barra { height: 100%; border-radius: 99px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th { text-align: left; color: #94a3b8; padding: 10px; border-bottom: 1px solid #334155; }
+  td { padding: 10px; border-bottom: 1px solid #1e293b; color: #cbd5e1; }
+  .selo { padding: 3px 10px; border-radius: 99px; font-size: 12px; font-weight: 600; white-space: nowrap; }
+  .rodape { color: #64748b; font-size: 12px; margin-top: 20px; }
+</style></head><body>
+  <h1>📦 Conferência de Pedidos x Notas</h1>
+  <p class="sub">Automação em Python que detecta divergências entre pedidos e faturamento · dados fictícios</p>
+
+  <div class="cards">
+    <div class="card"><div class="rotulo">Pedidos conferidos</div><div class="numero azul">100</div><div class="detalhe">77 faturados · 23 em separação</div></div>
+    <div class="card"><div class="rotulo">Notas conferidas</div><div class="numero">76</div><div class="detalhe">documentos de faturamento</div></div>
+    <div class="card"><div class="rotulo">Divergências</div><div class="numero vermelho">11</div><div class="detalhe">precisam de ação da operação</div></div>
+    <div class="card"><div class="rotulo">Pedidos OK</div><div class="numero verde">88%</div><div class="detalhe">68 de 77 faturados sem erro</div></div>
+    <div class="card"><div class="rotulo">Total faturado</div><div class="numero amarelo">R$ 154.171,24</div><div class="detalhe">soma dos pedidos faturados</div></div>
+  </div>
+
+  <div class="grade">
+    <div class="painel"><h2>⚠️ Divergências por tipo</h2>
+        <div class="barra-linha">
+          <span class="barra-rotulo">Valor diferente</span>
+          <div class="barra-trilho"><div class="barra" style="width:100%;background:#f59e0b"></div></div>
+          <strong>6</strong>
+        </div>
+        <div class="barra-linha">
+          <span class="barra-rotulo">Pedido sem nota</span>
+          <div class="barra-trilho"><div class="barra" style="width:50%;background:#ef4444"></div></div>
+          <strong>3</strong>
+        </div>
+        <div class="barra-linha">
+          <span class="barra-rotulo">Nota sem pedido</span>
+          <div class="barra-trilho"><div class="barra" style="width:17%;background:#8b5cf6"></div></div>
+          <strong>1</strong>
+        </div>
+        <div class="barra-linha">
+          <span class="barra-rotulo">Nota duplicada</span>
+          <div class="barra-trilho"><div class="barra" style="width:17%;background:#06b6d4"></div></div>
+          <strong>1</strong>
+        </div></div>
+    <div class="painel"><h2>🏆 Faturamento por cliente (top 5)</h2>
+        <div class="barra-linha">
+          <span class="barra-rotulo">Atacado Ômega</span>
+          <div class="barra-trilho"><div class="barra" style="width:100%;background:#22c55e"></div></div>
+          <strong>R$ 24.831,20</strong>
+        </div>
+        <div class="barra-linha">
+          <span class="barra-rotulo">Varejo Tau</span>
+          <div class="barra-trilho"><div class="barra" style="width:92%;background:#22c55e"></div></div>
+          <strong>R$ 22.902,61</strong>
+        </div>
+        <div class="barra-linha">
+          <span class="barra-rotulo">Loja Gama</span>
+          <div class="barra-trilho"><div class="barra" style="width:87%;background:#22c55e"></div></div>
+          <strong>R$ 21.567,77</strong>
+        </div>
+        <div class="barra-linha">
+          <span class="barra-rotulo">Distribuidora Delta</span>
+          <div class="barra-trilho"><div class="barra" style="width:86%;background:#22c55e"></div></div>
+          <strong>R$ 21.280,63</strong>
+        </div>
+        <div class="barra-linha">
+          <span class="barra-rotulo">Papelaria Beta</span>
+          <div class="barra-trilho"><div class="barra" style="width:77%;background:#22c55e"></div></div>
+          <strong>R$ 19.228,96</strong>
+        </div></div>
+  </div>
+
+  <div class="painel">
+    <h2>🔎 Detalhe das divergências</h2>
+    <table><tr><th>Tipo</th><th>Pedido</th><th>Detalhe</th></tr>
+        <tr>
+          <td><span class="selo" style="background:#f59e0b22;color:#f59e0b">Valor diferente</span></td>
+          <td>13</td>
+          <td>pedido R$ 3349.71 x nota R$ 3684.68</td>
+        </tr>
+        <tr>
+          <td><span class="selo" style="background:#ef444422;color:#ef4444">Pedido sem nota</span></td>
+          <td>17</td>
+          <td>pedido faturado sem nota correspondente</td>
+        </tr>
+        <tr>
+          <td><span class="selo" style="background:#f59e0b22;color:#f59e0b">Valor diferente</span></td>
+          <td>26</td>
+          <td>pedido R$ 2746.71 x nota R$ 3021.38</td>
+        </tr>
+        <tr>
+          <td><span class="selo" style="background:#ef444422;color:#ef4444">Pedido sem nota</span></td>
+          <td>34</td>
+          <td>pedido faturado sem nota correspondente</td>
+        </tr>
+        <tr>
+          <td><span class="selo" style="background:#f59e0b22;color:#f59e0b">Valor diferente</span></td>
+          <td>39</td>
+          <td>pedido R$ 2854.74 x nota R$ 3140.21</td>
+        </tr>
+        <tr>
+          <td><span class="selo" style="background:#f59e0b22;color:#f59e0b">Valor diferente</span></td>
+          <td>65</td>
+          <td>pedido R$ 2153.45 x nota R$ 2368.8</td>
+        </tr>
+        <tr>
+          <td><span class="selo" style="background:#f59e0b22;color:#f59e0b">Valor diferente</span></td>
+          <td>78</td>
+          <td>pedido R$ 2967.33 x nota R$ 3264.06</td>
+        </tr>
+        <tr>
+          <td><span class="selo" style="background:#ef444422;color:#ef4444">Pedido sem nota</span></td>
+          <td>85</td>
+          <td>pedido faturado sem nota correspondente</td>
+        </tr>
+        <tr>
+          <td><span class="selo" style="background:#f59e0b22;color:#f59e0b">Valor diferente</span></td>
+          <td>91</td>
+          <td>pedido R$ 1358.64 x nota R$ 1494.5</td>
+        </tr>
+        <tr>
+          <td><span class="selo" style="background:#8b5cf622;color:#8b5cf6">Nota sem pedido</span></td>
+          <td>777</td>
+          <td>nota 9999 sem pedido correspondente</td>
+        </tr>
+        <tr>
+          <td><span class="selo" style="background:#06b6d422;color:#06b6d4">Nota duplicada</span></td>
+          <td>—</td>
+          <td>nota 5001 aparece mais de uma vez</td>
+        </tr></table>
+  </div>
+
+  <p class="rodape">Gerado automaticamente por dashboard.py · projeto pessoal de estudo, dados fictícios · github.com/Rooghh/conferencia-pedidos-notas</p>
+</body></html>
